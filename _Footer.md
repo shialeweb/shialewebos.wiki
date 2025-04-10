@@ -1,4 +1,4 @@
-# ShialewebOS GNU/Linux 2025 Viva Mexico  
+# ShialewebOS GNU/Linux 
 
 **El Sistema Operativo**
 **De Mexico Para Los**
